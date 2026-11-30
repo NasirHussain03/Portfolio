@@ -320,26 +320,24 @@ export function SkillsAndAchievementsSection({
               {visibleCertifications.map((cert) => (
                 <article
                   key={cert.id}
-                  className="flex flex-col justify-between rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-5 shadow-[var(--shadow-card)] transition-[transform,border-color] duration-150 hover:-translate-y-0.5 hover:border-[#A53DFF]/45"
+                  className="group flex flex-col justify-between rounded-2xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-5 shadow-[var(--shadow-card)] transition-[transform,border-color] duration-150 hover:-translate-y-0.5 hover:border-[#A53DFF]/45"
                 >
                   <div>
-                    {/* Optional clean thumbnail preview for image certificates */}
-                    {cert.assetType === 'image' && (
-                      <button
-                        type="button"
-                        onClick={() => setPreviewCert(cert)}
-                        aria-label={`Preview ${cert.title}`}
-                        className="mb-4 block aspect-[16/10] w-full overflow-hidden rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-subtle)]"
-                      >
-                        <img
-                          src={cert.assetUrl}
-                          alt={cert.title}
-                          referrerPolicy="no-referrer"
-                          loading="lazy"
-                          className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
-                        />
-                      </button>
-                    )}
+                    {/* Visual certificate preview thumbnail for every credential */}
+                    <button
+                      type="button"
+                      onClick={() => setPreviewCert(cert)}
+                      aria-label={`Preview ${cert.title}`}
+                      className="mb-4 flex aspect-[16/11] w-full items-center justify-center overflow-hidden rounded-xl border border-[var(--border-hairline)] bg-white p-1.5 shadow-xs transition-colors group-hover:border-[#A53DFF]/40"
+                    >
+                      <img
+                        src={cert.previewImageUrl}
+                        alt={cert.title}
+                        referrerPolicy="no-referrer"
+                        loading="lazy"
+                        className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                      />
+                    </button>
 
                     <div className="flex items-center justify-between gap-2 text-xs text-[var(--text-muted)]">
                       <span className="truncate font-semibold text-[#A53DFF] dark:text-[#C084FC]">
@@ -367,28 +365,28 @@ export function SkillsAndAchievementsSection({
                   </div>
 
                   <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border-hairline)] pt-3.5 text-xs font-semibold">
-                    {cert.assetType === 'image' ? (
-                      <button
-                        type="button"
-                        onClick={() => setPreviewCert(cert)}
-                        className="inline-flex min-h-[36px] items-center gap-1.5 text-[#A53DFF] dark:text-[#C084FC] hover:underline underline-offset-4 whitespace-nowrap"
-                      >
-                        <Eye className="h-3.5 w-3.5" aria-hidden="true" />
-                        <span>Preview</span>
-                      </button>
-                    ) : (
-                      <a
-                        href={cert.assetUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex min-h-[36px] items-center gap-1.5 text-[#A53DFF] dark:text-[#C084FC] hover:underline underline-offset-4 whitespace-nowrap"
-                      >
-                        <FileText className="h-3.5 w-3.5" aria-hidden="true" />
-                        <span>View PDF</span>
-                      </a>
-                    )}
+                    <button
+                      type="button"
+                      onClick={() => setPreviewCert(cert)}
+                      className="inline-flex min-h-[36px] items-center gap-1.5 text-[#A53DFF] dark:text-[#C084FC] hover:underline underline-offset-4 whitespace-nowrap"
+                    >
+                      <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Preview</span>
+                    </button>
 
                     <div className="flex items-center gap-3">
+                      {cert.assetType === 'pdf' && (
+                        <a
+                          href={cert.assetUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`Open PDF for ${cert.title}`}
+                          className="inline-flex min-h-[36px] items-center gap-1 text-[var(--text-secondary)] hover:text-[#A53DFF] dark:hover:text-[#C084FC] transition-colors whitespace-nowrap"
+                        >
+                          <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>PDF</span>
+                        </a>
+                      )}
                       {cert.verifyUrl && (
                         <a
                           href={cert.verifyUrl}
@@ -418,7 +416,7 @@ export function SkillsAndAchievementsSection({
         </div>
       </section>
 
-      {/* Lightbox Modal for Image Certificates */}
+      {/* Lightbox Modal for Certificate Previews */}
       {previewCert && (
         <div
           role="dialog"
@@ -459,9 +457,9 @@ export function SkillsAndAchievementsSection({
               </button>
             </div>
 
-            <div className="mt-5 overflow-hidden rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-subtle)]">
+            <div className="mt-5 flex items-center justify-center overflow-hidden rounded-xl border border-[var(--border-hairline)] bg-white p-2">
               <img
-                src={previewCert.assetUrl}
+                src={previewCert.previewImageUrl}
                 alt={previewCert.title}
                 referrerPolicy="no-referrer"
                 className="max-h-[65vh] w-full object-contain"
@@ -474,6 +472,17 @@ export function SkillsAndAchievementsSection({
                 {previewCert.domain}
               </p>
               <div className="flex flex-wrap items-center gap-3">
+                {previewCert.assetType === 'pdf' && (
+                  <a
+                    href={previewCert.assetUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-[40px] items-center gap-1.5 rounded-md border border-[var(--border-strong)] px-4 py-2 text-xs font-semibold text-[var(--text-primary)] hover:border-[#A53DFF] transition-colors whitespace-nowrap"
+                  >
+                    <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Open Original PDF</span>
+                  </a>
+                )}
                 {previewCert.verifyUrl && (
                   <a
                     href={previewCert.verifyUrl}

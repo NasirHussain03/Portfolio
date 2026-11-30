@@ -70,6 +70,7 @@ export interface CertificationItem {
   credentialId?: string;
   highlight?: string;
   assetUrl: string;
+  previewImageUrl: string;
   assetType: 'pdf' | 'image';
   verifyUrl?: string;
 }
@@ -489,6 +490,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     credentialId: '103009583OCI25GAIOCP',
     highlight: 'Oracle Certified Professional',
     assetUrl: '/assets/aistudio/Generative_AI_by_Oracle_eCertificate_8b8b3874.pdf',
+    previewImageUrl: '/assets/cert-previews/oracle-genai-pro.jpg',
     assetType: 'pdf',
   },
   {
@@ -501,6 +503,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     credentialId: '103009583OFAASOFA',
     highlight: 'Oracle Certified Foundations Associate',
     assetUrl: '/assets/aistudio/Oracle_Fusion_AI_Agent_Studio__eCertificate_cbd25b42.pdf',
+    previewImageUrl: '/assets/cert-previews/oracle-ai-agent-studio.jpg',
     assetType: 'pdf',
   },
   {
@@ -513,6 +516,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     credentialId: '103009583OCI25AICFA',
     highlight: 'Oracle Certified Foundations Associate',
     assetUrl: '/assets/aistudio/Oracle_Foundation_Associate_eCertificate_63877b1a.pdf',
+    previewImageUrl: '/assets/cert-previews/oracle-ai-foundations.jpg',
     assetType: 'pdf',
   },
   {
@@ -525,6 +529,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     highlight: '60 Hours Training Badge',
     assetUrl:
       '/assets/aistudio/AWS_Academy_Graduate___Cloud_Architecting___Training_Badge_Badge20251119-32-d4pcys_896d36db.pdf',
+    previewImageUrl: '/assets/cert-previews/aws-cloud-architecting.jpg',
     assetType: 'pdf',
     verifyUrl: 'https://www.credly.com/go/LSM0bVnx',
   },
@@ -538,6 +543,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     credentialId: '4c12ce6f-4c42-441f-a30e-1c76096451c0',
     highlight: 'Employability Advantage Industry Project',
     assetUrl: '/assets/aistudio/Australia_workshop_ab25b13f.pdf',
+    previewImageUrl: '/assets/cert-previews/eca-australia-nextjs.jpg',
     assetType: 'pdf',
   },
   {
@@ -551,6 +557,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     highlight: '3-Day Hands-On Bootcamp',
     assetUrl:
       '/assets/aistudio/AI_Agents_using_n8n__LetsUpgrade__LUEAIASEPT12592_91166c41.pdf',
+    previewImageUrl: '/assets/cert-previews/n8n-ai-agents.jpg',
     assetType: 'pdf',
   },
   {
@@ -564,6 +571,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     highlight: '2-Day Intensive Bootcamp',
     assetUrl:
       '/assets/aistudio/Prompt_Engineering__LetsUpgrade__LUEPESEPT125501_3a40beed.pdf',
+    previewImageUrl: '/assets/cert-previews/prompt-engineering-lu.jpg',
     assetType: 'pdf',
   },
   {
@@ -575,6 +583,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     category: 'software-ai',
     highlight: '8-Week Course Completion',
     assetUrl: '/assets/aistudio/JavaScript_GFG_5d25d376.jpg',
+    previewImageUrl: '/assets/aistudio/JavaScript_GFG_5d25d376.jpg',
     assetType: 'image',
     verifyUrl:
       'https://media.geeksforgeeks.org/courses/certificates/1aaef21653ecdf4ad65a0c24e4771152.pdf',
@@ -589,6 +598,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     credentialId: 'LUESQLSEPT125259',
     highlight: '3-Day Intensive Bootcamp',
     assetUrl: '/assets/aistudio/SQL__LetsUpgrade__LUESQLSEPT125259_8ea6a75e.pdf',
+    previewImageUrl: '/assets/cert-previews/sql-bootcamp-lu.jpg',
     assetType: 'pdf',
   },
   {
@@ -600,6 +610,8 @@ export const CERTIFICATIONS: CertificationItem[] = [
     category: 'honors',
     highlight: 'Rank 189 / 16,212 Contestants (Top 1.2%)',
     assetUrl:
+      '/assets/aistudio/Certificates_-_Final-189_Knowledge_is_Strength_c27a47ec.jpg',
+    previewImageUrl:
       '/assets/aistudio/Certificates_-_Final-189_Knowledge_is_Strength_c27a47ec.jpg',
     assetType: 'image',
   },
@@ -613,6 +625,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     highlight: '10-Week Course Completion',
     assetUrl:
       '/assets/aistudio/Digital_Marketing___GFG___8922825587da3d42c854f39bda7130c0_1d146e39.pdf',
+    previewImageUrl: '/assets/cert-previews/gfg-digital-marketing.jpg',
     assetType: 'pdf',
     verifyUrl:
       'https://media.geeksforgeeks.org/courses/certificates/8922825587da3d42c854f39bda7130c0.pdf',

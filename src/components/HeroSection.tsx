@@ -93,11 +93,42 @@ export function HeroSection({
             </div>
           </div>
 
-          {/* Right Column: Clean, Unobstructed Framed Portrait Card (proper 3:4 aspect ratio) */}
+          {/* Right Column: Elevated Framed Portrait with Ambient Violet Glow & Status Badge */}
           <div className="flex justify-center md:col-span-5 md:justify-end">
-            <div className="w-full max-w-[290px] sm:max-w-[320px] md:max-w-[340px] lg:max-w-[400px] overflow-hidden rounded-3xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-2.5 shadow-[0_24px_60px_-20px_rgba(19,34,56,0.18)] dark:shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)]">
-              <div className="aspect-[3/4] w-full overflow-hidden rounded-[18px] bg-[var(--bg-subtle)]">
-                <ProfilePortrait variant="hero" />
+            <div className="relative group w-full max-w-[290px] sm:max-w-[320px] md:max-w-[340px] lg:max-w-[380px]">
+              {/* Ambient Glow Aura */}
+              <div
+                aria-hidden="true"
+                className="absolute -inset-1.5 rounded-[32px] bg-gradient-to-tr from-[#A53DFF]/35 via-[#7928CA]/20 to-[#6366F1]/30 opacity-75 blur-xl transition-all duration-500 group-hover:opacity-100 group-hover:blur-2xl"
+              />
+
+              {/* Main Glassmorphic Card Container */}
+              <div className="relative overflow-hidden rounded-[28px] border border-[#A53DFF]/30 bg-[var(--bg-surface)] p-2.5 shadow-[0_24px_60px_-20px_rgba(165,61,255,0.2)] dark:shadow-[0_24px_60px_-20px_rgba(0,0,0,0.7)] backdrop-blur-md">
+                <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[20px] bg-gradient-to-b from-[#201538]/20 to-[#0A0D14]/30">
+                  <ProfilePortrait variant="hero" />
+
+                  {/* Subtle bottom vignette gradient to blend portrait naturally */}
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[var(--bg-surface)] via-[var(--bg-surface)]/40 to-transparent"
+                  />
+
+                  {/* Sleek Floating Status Badge */}
+                  <div className="absolute inset-x-3 bottom-3 flex items-center justify-between rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)]/90 px-3 py-2 shadow-md backdrop-blur-md">
+                    <div className="flex items-center gap-2">
+                      <span className="relative flex h-2 w-2">
+                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
+                        <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
+                      </span>
+                      <span className="font-mono text-[11px] font-semibold text-[var(--text-primary)]">
+                        Open to Opportunities
+                      </span>
+                    </div>
+                    <span className="font-mono text-[10px] text-[var(--text-muted)]">
+                      Gurgaon, IN
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

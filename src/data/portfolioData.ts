@@ -76,7 +76,7 @@ export interface CertificationItem {
 }
 
 export const RESUME_ASSET_PATH =
-  '/assets/aistudio/MD_NASIR_HUSSAIN__resume__2.0_46f635e0.pdf';
+  '/assets/aistudio/MD_Nasir_Hussain_Resume.pdf';
 
 export const RESUME_DOWNLOAD_FILENAME = 'MD_Nasir_Hussain_Resume.pdf';
 
@@ -286,27 +286,29 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'omnidownloader',
     title: 'OmniDownloader Engine',
-    tagline: 'Multi-threaded media & asset download utility with modular backend',
+    tagline: 'Universal media extraction & stream processing platform',
     category: 'automation',
     categoryLabel: 'Automation & Tools',
     year: '2026',
     featured: false,
     repoUrl: 'https://github.com/NasirHussain03/omnidownloader',
     liveUrl: 'https://omnidownloader-0wsx.onrender.com/',
-    stack: ['Python', 'Asyncio', 'HTML5', 'Automation', 'CLI & Web'],
+    stack: ['Python', 'FastAPI', 'Asyncio', 'httpx', 'yt-dlp', 'Docker', 'Render'],
     relevantRoles: ['all', 'full-stack', 'ai-llm'],
     summary:
       'Modular high-throughput media retrieval engine supporting concurrent download streams, status reporting, and extensible format extractors.',
     architectureHighlights: [
-      'Concurrent download pipeline designed to keep network I/O non-blocking and responsive.',
-      'Modular extractor and formatter layer separating URL parsing from storage output.',
+      'Asynchronous extraction pipeline supporting YouTube, Instagram, Facebook, and TikTok.',
+      'Stream resolution with automatic format fallback and concurrent request handling, cutting extraction time by 85%.',
+      'Dockerized deployment on Render with Cloudflare integration, caching, and health monitoring.',
     ],
     engineeringDecisions: [
       'Isolated transport retries and media parsing into composable modules for easy extension across new sources.',
     ],
     metrics: [
-      { label: 'Concurrency', value: 'Multi-Threaded' },
-      { label: 'Interface', value: 'Modular Backend' },
+      { label: 'Extraction Speed', value: '85% Faster' },
+      { label: 'Platforms', value: 'YT · IG · FB · TikTok' },
+      { label: 'Infrastructure', value: 'Render + Cloudflare' },
     ],
     diagramType: 'omnidownloader',
   },
@@ -370,7 +372,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: 'ethara-ai',
     role: 'LLM Post Training Expert',
     company: 'Ethara AI',
-    location: 'Full-time · Remote',
+    location: 'Full-time',
     period: 'Aug 2026 – Present',
     engagement: 'Full-time Employee · LLM Evaluation & SFT',
     relevantRoles: ['all', 'ai-llm', 'annotation'],
@@ -427,6 +429,11 @@ export const SKILL_GROUPS: SkillGroup[] = [
     title: 'AI, LLMs & Evaluation',
     relevantRoles: ['all', 'ai-llm', 'annotation'],
     items: [
+      'OpenAI GPT & Claude APIs',
+      'Gemini API',
+      'RAG & FAISS Vector Search',
+      'Multi-Agent Systems',
+      'Model Context Protocol (MCP)',
       'PyTorch',
       'YOLOv8',
       'LLM Post-Training (SFT)',
@@ -442,29 +449,41 @@ export const SKILL_GROUPS: SkillGroup[] = [
     id: 'languages',
     title: 'Programming Languages',
     relevantRoles: ['all', 'ai-llm', 'full-stack', 'annotation'],
-    items: ['Python', 'Java', 'JavaScript (ES2022+)', 'SQL'],
+    items: ['Python', 'TypeScript', 'JavaScript (ES2022+)', 'Java', 'SQL'],
   },
   {
     id: 'full-stack',
-    title: 'Full-Stack & APIs',
+    title: 'Web & API Development',
     relevantRoles: ['all', 'full-stack'],
     items: [
-      'React 19',
+      'React.js',
       'Node.js',
       'Express.js',
       'FastAPI',
-      'Flask',
       'REST APIs',
       'JWT Authentication',
       'Role-Based Access Control',
+      'Tailwind CSS',
+      'Bootstrap',
       'HTML5 & CSS3',
     ],
   },
   {
     id: 'cloud-db',
-    title: 'Databases, Cloud & Tooling',
+    title: 'Databases, DevOps & Tools',
     relevantRoles: ['all', 'full-stack', 'ai-llm'],
-    items: ['MongoDB', 'MySQL', 'SQLite', 'Docker', 'Railway', 'Git & GitHub', 'VS Code'],
+    items: [
+      'MongoDB',
+      'SQL',
+      'Docker',
+      'GitHub Actions (CI/CD)',
+      'Git & GitHub',
+      'Postman',
+      'VS Code',
+      'AntiGravity',
+      'pytest & mypy',
+      'uv & Ruff',
+    ],
   },
   {
     id: 'cs-core',

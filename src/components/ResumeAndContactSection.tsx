@@ -33,6 +33,8 @@ interface ResumeAndContactSectionProps {
 
 const OPPORTUNITY_TYPES = [
   'AI / LLM Post-Training Role',
+  'AI Engineer',
+  'Data Engineer',
   'Full-Stack Software Engineer',
   'Machine Learning / Computer Vision',
   'AI Trainer / Data Annotation Specialist',

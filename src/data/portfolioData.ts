@@ -211,7 +211,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['Python', 'PyTorch', 'YOLOv8', 'FastAPI', 'Flask', 'Computer Vision'],
     relevantRoles: ['all', 'ai-llm', 'full-stack'],
     summary:
-      'End-to-end real-time safety and emergency detection application using YOLOv8 and PyTorch to detect fire hazards and human presence simultaneously in uploaded images and video footage, served through a Python API backend with annotated confidence outputs.',
+      'Real-time safety and hazard detection system using YOLOv8 and PyTorch to identify fire and human presence simultaneously in images and video streams.',
     architectureHighlights: [
       'Dual-class YOLOv8 & PyTorch inference pipeline tuned to detect both fire regions and humans in high-risk frames.',
       'Python FastAPI/Flask media processing backend handling asynchronous image/video uploads and structured detection payloads.',
@@ -240,7 +240,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['React', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Railway'],
     relevantRoles: ['all', 'full-stack'],
     summary:
-      'Production-oriented full-stack project management application enabling teams to organize sprints, assign tasks, and govern permissions with secure JWT authentication and Role-Based Access Control (Admin vs. Member), deployed via a unified monorepo on Railway.',
+      'Full-stack team project management SaaS featuring sprint organization, task assignment, and secure role-based access control (RBAC) via JWT.',
     architectureHighlights: [
       'Secure REST API built on Node.js and Express with stateless JWT authentication and route-level RBAC guards.',
       'Clear Admin vs. Member permission boundaries separating workspace administration from contributor task execution.',
@@ -269,7 +269,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['JavaScript', 'React', 'Node.js', 'REST API', 'Multi-Tenant Scoping'],
     relevantRoles: ['all', 'full-stack'],
     summary:
-      'Inventory operations platform designed to track stock levels, manage customer directories, and process orders from a single workspace while strictly scoping records privately to each authenticated account.',
+      'Smart inventory management platform designed to track stock levels, handle customer directories, and process orders with private account scoping.',
     architectureHighlights: [
       'Unified product catalog, customer directory, and order processing pipeline with strict account-level data isolation.',
       'Real-time inventory stock reconciliation on order creation to prevent overselling and stale counts.',
@@ -296,7 +296,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['Python', 'Asyncio', 'HTML5', 'Automation', 'CLI & Web'],
     relevantRoles: ['all', 'full-stack', 'ai-llm'],
     summary:
-      'High-throughput media and asset retrieval engine built with a modular architecture supporting concurrent download streams, clean status reporting, and extensible format handlers.',
+      'Modular high-throughput media retrieval engine supporting concurrent download streams, status reporting, and extensible format extractors.',
     architectureHighlights: [
       'Concurrent download pipeline designed to keep network I/O non-blocking and responsive.',
       'Modular extractor and formatter layer separating URL parsing from storage output.',
@@ -322,7 +322,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['Python', 'Generative AI API', 'Prompt Engineering', 'Web UI'],
     relevantRoles: ['all', 'ai-llm', 'annotation'],
     summary:
-      'Context-aware conversational web assistant powered by Python and Generative AI APIs, engineered with structured system prompting for accurate, controllable user interactions and rapid local deployment.',
+      'Context-aware conversational web assistant powered by Python and GenAI APIs, engineered with structured system prompts for accurate interactions.',
     architectureHighlights: [
       'Structured prompt template layer separating system instructions, conversation history, and user queries.',
       'Lightweight web interface designed for low-friction testing and clean integration into larger apps.',
@@ -349,7 +349,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'RBAC'],
     relevantRoles: ['all', 'full-stack'],
     summary:
-      'Collaborative MERN-stack task management system featuring real-time task state tracking, team assignment workflows, role-based access control, and a responsive interface with light/dark theme support.',
+      'Collaborative MERN-stack task manager featuring real-time state tracking, team assignment workflows, role-based access control, and dark theme support.',
     architectureHighlights: [
       'Full CRUD REST backend paired with reactive React state management and live Vercel preview deployment.',
       'Responsive dashboard layout engineered for both desktop planners and mobile updates.',
@@ -370,9 +370,9 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: 'ethara-ai',
     role: 'LLM Post Training Expert',
     company: 'Ethara AI',
-    location: 'Remote',
+    location: 'Full-time · Remote',
     period: 'Aug 2026 – Present',
-    engagement: 'LLM Evaluation & SFT',
+    engagement: 'Full-time Employee · LLM Evaluation & SFT',
     relevantRoles: ['all', 'ai-llm', 'annotation'],
     summary:
       'Operating benchmark evaluation and Supervised Fine-Tuning (SFT) pipelines across multiple large language models to systematically uncover and remediate reasoning weaknesses.',

@@ -164,7 +164,7 @@ export function ProjectsSection({
                         {project.title}
                       </h3>
 
-                      <p className="mt-2.5 text-sm leading-relaxed text-[var(--text-secondary)]">
+                      <p className="mt-2.5 line-clamp-3 text-sm leading-relaxed text-[var(--text-secondary)]">
                         {project.summary}
                       </p>
 

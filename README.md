@@ -13,17 +13,12 @@ AI & LLM Post-Training Engineer specializing in Generative AI, with production e
 
 ---
 
-## 🛠️ Technical Skills
+## 🎓 Education
 
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **Generative AI & LLMs** | OpenAI GPT, Claude, Gemini APIs, RAG, FAISS Vector Search, Multi-Agent Systems, Model Context Protocol (MCP), Prompt Engineering, LLM Evaluation, PyTorch, YOLOv8 |
-| **Programming Languages** | Python, TypeScript, JavaScript (ES2022+), Java, SQL |
-| **Web & API Development** | React.js, Node.js, Express.js, FastAPI, Flask, REST APIs, JWT Authentication, Role-Based Access Control (RBAC), Tailwind CSS, Bootstrap, HTML5, CSS3 |
-| **Databases & Storage** | MongoDB, MySQL, SQLite |
-| **DevOps & Cloud** | Docker, GitHub Actions (CI/CD), Git hooks, pytest, mypy, Ruff, uv, Railway, Render, Vercel, Cloudflare |
-| **Developer Tools** | Git, GitHub, Postman, VS Code, AntiGravity |
-| **CS Foundations** | Data Structures & Algorithms, Object-Oriented Programming, Operating Systems, DBMS |
+**Bachelor of Technology in Computer Science & Engineering**  
+**Quantum University**, Roorkee, Uttarakhand  
+*2022 – June 2026* | **CGPA: 8.53 / 10**  
+🏆 **Award:** **2x Consecutive Department Topper** (Maintained the highest academic rank across the CSE department for two consecutive academic years).
 
 ---
 
@@ -40,6 +35,20 @@ AI & LLM Post-Training Engineer specializing in Generative AI, with production e
 - Curated and annotated high-quality prompt-completion datasets to strengthen logical reasoning and factual accuracy for Large Language Models.
 - Audited AI-generated outputs against quality, safety, helpfulness, and policy-compliance guidelines to identify bias, edge cases, and hallucinations.
 - Streamlined dataset preparation and output-verification workflows using structured analytical checks to improve annotation consistency.
+
+---
+
+## 🛠️ Technical Skills
+
+| Domain | Technologies & Frameworks |
+| :--- | :--- |
+| **Generative AI & LLMs** | OpenAI GPT, Claude, Gemini APIs, RAG, FAISS Vector Search, Multi-Agent Systems, Model Context Protocol (MCP), Prompt Engineering, LLM Evaluation, PyTorch, YOLOv8 |
+| **Programming Languages** | Python, TypeScript, JavaScript (ES2022+), Java, SQL |
+| **Web & API Development** | React.js, Node.js, Express.js, FastAPI, Flask, REST APIs, JWT Authentication, Role-Based Access Control (RBAC), Tailwind CSS, Bootstrap, HTML5, CSS3 |
+| **Databases & Storage** | MongoDB, MySQL, SQLite |
+| **DevOps & Cloud** | Docker, GitHub Actions (CI/CD), Git hooks, pytest, mypy, Ruff, uv, Railway, Render, Vercel, Cloudflare |
+| **Developer Tools** | Git, GitHub, Postman, VS Code, AntiGravity |
+| **CS Foundations** | Data Structures & Algorithms, Object-Oriented Programming, Operating Systems, DBMS |
 
 ---
 
@@ -88,15 +97,6 @@ AI & LLM Post-Training Engineer specializing in Generative AI, with production e
 - Engineered an inventory platform to track stock levels, manage customer directories, and process orders.
 - Scoped all database queries by authenticated account context to guarantee strict tenant data privacy.
 - 📂 **[GitHub Repository](https://github.com/NasirHussain03/Stockflow-smart-inventory-management-system)**
-
----
-
-## 🎓 Education
-
-**Bachelor of Technology in Computer Science & Engineering**  
-**Quantum University**, Roorkee, Uttarakhand  
-*2022 – June 2026* | **CGPA: 8.53 / 10**  
-🏆 **Award:** **2x Consecutive Department Topper** (Maintained the highest academic rank across the CSE department for two consecutive academic years).
 
 ---
 
